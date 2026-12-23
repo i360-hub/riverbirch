@@ -122,7 +122,7 @@ const townConfigs: TownConfig[] = [
     // nc" ~70/mo, "tree removal boone nc" ~40/mo). Bespoke tags — exact-match,
     // front-loaded, under ~60 chars — instead of the shared town formula.
     seoTitle: "Tree Service in Boone, NC | Removal & Storm Cleanup",
-    seoMetaDescription: `Boone, NC tree removal & fast storm cleanup — from tight downtown lots near App State to wooded ridgetop homes. Fully insured, 5.0★ on Google. Free estimates: ${PHONE}.`,
+    seoMetaDescription: `Boone, NC tree removal and storm cleanup, from tight downtown lots to wooded ridgetops. Fully insured, 5.0★ on Google. Free estimates: ${PHONE}.`,
     local: {
       conditions: "Boone sits around 3,300 feet, and its trees run from the tight, mature street canopy near downtown and Appalachian State to steep wooded ridgetop lots on the edges of town. Rhododendron, white pine, and ailing hemlocks are everywhere, and the big older hardwoods leaning over campus-area rentals and hillside neighborhoods need regular hazard assessment.",
       jobs: "Boone keeps us busy with technical removals over houses and parked cars, crown reduction on large hardwoods near power lines, and cleanup after the wind events that funnel through the valley. Room to work is the constant challenge in town, so we rope and lower most Boone removals in controlled pieces rather than dropping anything whole.",
@@ -472,8 +472,8 @@ function makeTown(cfg: TownConfig): Town {
     name,
     state,
     county,
-    title: cfg.seoTitle ?? `Tree Service in ${name}, ${state} | Tree Removal & Storm Cleanup | River Birch`,
-    metaDescription: cfg.seoMetaDescription ?? `Fully-insured tree removal, fast storm & ice cleanup, trimming, stump grinding & land clearing in ${name}, ${state}. Local River Birch crew, 5.0★ on Google. Free estimates — ${PHONE}.`,
+    title: cfg.seoTitle ?? `Tree Service in ${name}, ${state} | River Birch`,
+    metaDescription: cfg.seoMetaDescription ?? `Tree service in ${name}, ${state}: tree removal, storm cleanup, trimming, stump grinding. Fully insured, 5.0★ on Google. Free estimates: ${PHONE}.`,
     h1: `Tree Service in ${name}, ${state}`,
     heroTag: "🌲 Local, Fully-Insured & Fast",
     heroSub: `River Birch Tree Service brings safe, insured tree removal, storm & ice cleanup, trimming, stump grinding, and land clearing to ${name} and the surrounding High Country. ${isHomeCounty ? `Owner Ezequiel Moreno and crew are based right here in ${county}.` : `Owner Ezequiel Moreno and crew are based nearby in Deep Gap and cover ${name} throughout ${county}.`}`,
@@ -495,7 +495,7 @@ function makeTown(cfg: TownConfig): Town {
       { tag: "h2", html: `Tree Services We Offer in ${name}` },
       { tag: "li", html: `<a href="/tree-removal">Tree removal</a>, including technical removals near homes and power lines` },
       { tag: "li", html: `<a href="/storm-damage-tree-removal">Emergency storm & ice-damage cleanup</a>` },
-      { tag: "li", html: `<a href="/land-clearing">Land, lot & driveway clearing</a> for building and reclaiming property` },
+      { tag: "li", html: `<a href="/land-clearing">Land clearing</a>, including lots and driveways, for building and reclaiming property` },
       { tag: "li", html: `<a href="/tree-trimming-pruning">Tree trimming & pruning</a> to keep your trees healthy and safe` },
       { tag: "li", html: `<a href="/stump-grinding">Stump grinding</a> below grade, with cleanup` },
       { tag: "li", html: `<a href="/view-clearing">View clearing</a> to reclaim your long-range mountain views` },

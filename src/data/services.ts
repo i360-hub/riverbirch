@@ -28,7 +28,7 @@ export const homepage = {
     "Serving Boone & the High Country",
   ],
   metaDescription:
-    "River Birch Tree Service — tree removal, fast storm & ice cleanup, trimming, stump grinding & land clearing in Boone & across the High Country. Fully insured. 5.0★ on Google. Call (828) 818-8505.",
+      "Boone, NC tree service: tree removal, storm and ice cleanup, trimming and stump grinding. Fully insured, 5.0★ on Google. Free estimates: (828) 818-8505.",
 } as const;
 
 export const services: Service[] = [
@@ -38,10 +38,10 @@ export const services: Service[] = [
     gridTitle: "Tree Removal",
     group: "removal",
     icon: "tree",
-    title: "Tree Removal in Boone & Deep Gap, NC | River Birch Tree Service",
+    title: "Tree Removal in Boone & Deep Gap, NC | River Birch",
     h1Lines: ["Tree Removal in Boone", "& the High Country, NC"],
     metaDescription:
-      "Safe, fully-insured tree removal in Boone, Deep Gap & across Watauga, Ashe & Avery Counties — including technical removals near homes and power lines. Free estimates. Call River Birch at (828) 818-8505.",
+      "Safe, fully insured tree removal in Boone, Deep Gap and the High Country, including trees near homes and power lines. Free estimates: (828) 818-8505.",
   },
   {
     slug: "storm-damage-tree-removal",
@@ -52,7 +52,7 @@ export const services: Service[] = [
     title: "Emergency Storm & Ice Damage Tree Removal | Boone, NC",
     h1Lines: ["Emergency Storm &", "Ice Damage Tree Cleanup"],
     metaDescription:
-      "Tree down from a storm or ice? River Birch offers priority emergency storm & ice-damage tree removal across Boone, Deep Gap & the High Country. Fully insured, fast response. Call (828) 818-8505.",
+      "Tree down from a storm or ice? Priority emergency tree removal in Boone, Deep Gap and the High Country. Fully insured, fast response. Call (828) 818-8505.",
   },
   {
     slug: "land-clearing",
@@ -60,10 +60,10 @@ export const services: Service[] = [
     gridTitle: "Land & Lot Clearing",
     group: "removal",
     icon: "wind",
-    title: "Land, Lot & Driveway Clearing in Boone, NC | River Birch",
+    title: "Land & Lot Clearing in Boone, NC | River Birch",
     h1Lines: ["Land, Lot & Driveway Clearing", "in Boone & the High Country"],
     metaDescription:
-      "Building, expanding, or opening up a mountain lot? River Birch clears land, lots, and driveways in Boone, Deep Gap & the High Country. Fully insured. Free estimates — (828) 818-8505.",
+      "Building or opening up a mountain lot? Land, lot and driveway clearing in Boone and the High Country. Fully insured. Free estimates: (828) 818-8505.",
   },
   {
     slug: "tree-trimming-pruning",
@@ -74,7 +74,7 @@ export const services: Service[] = [
     title: "Tree Trimming & Pruning | Boone & the High Country, NC",
     h1Lines: ["Tree Trimming & Pruning", "in Boone & the High Country"],
     metaDescription:
-      "Keep your trees healthy, safe, and shaped right. River Birch provides expert tree trimming and pruning in Boone, Blowing Rock & across the High Country. Fully insured. Call (828) 818-8505.",
+      "Tree trimming and pruning in Boone, Blowing Rock and the High Country to keep your trees healthy and safe. Fully insured. Call (828) 818-8505.",
   },
   {
     slug: "stump-grinding",
@@ -82,10 +82,10 @@ export const services: Service[] = [
     gridTitle: "Stump Grinding",
     group: "care",
     icon: "hazard",
-    title: "Stump Grinding in Boone & Deep Gap, NC | River Birch Tree Service",
+    title: "Stump Grinding in Boone & Deep Gap, NC | River Birch",
     h1Lines: ["Stump Grinding in Boone", "& Deep Gap, NC"],
     metaDescription:
-      "Grind that stump below grade and reclaim your yard. River Birch offers stump grinding across Boone, Deep Gap & the High Country. Fully insured, free estimates. Call (828) 818-8505.",
+      "Stump grinding in Boone, Deep Gap and the High Country. We grind below grade so you get your yard back. Fully insured. Free estimates: (828) 818-8505.",
   },
   {
     slug: "view-clearing",
@@ -96,7 +96,7 @@ export const services: Service[] = [
     title: "View Clearing in Boone & Blowing Rock, NC | River Birch",
     h1Lines: ["View Clearing in Boone,", "Blowing Rock & the High Country"],
     metaDescription:
-      "Reclaim your mountain view without clear-cutting. River Birch does selective view clearing, view topping, and enhancement in Blowing Rock, Boone & across the High Country. Fully insured. Call (828) 818-8505.",
+      "Get your mountain view back without clear-cutting. Selective view clearing in Boone, Blowing Rock and the High Country. Fully insured. Call (828) 818-8505.",
   },
   {
     slug: "tree-planting-transplanting",
@@ -104,10 +104,10 @@ export const services: Service[] = [
     gridTitle: "Planting & Transplanting",
     group: "care",
     icon: "tree",
-    title: "Tree Planting & Transplanting | Boone & the High Country, NC | River Birch",
+    title: "Tree Planting & Transplanting in Boone | River Birch",
     h1Lines: ["Tree Planting & Transplanting", "in the High Country, NC"],
     metaDescription:
-      "River Birch plants new trees and transplants established ones across Watauga, Ashe & Avery Counties — High Country-hardy species, set and moved to survive. Fully insured, free estimates. Call (828) 818-8505.",
+      "Tree planting and transplanting in Watauga, Ashe and Avery Counties with species hardy to the High Country. Fully insured. Call (828) 818-8505.",
   },
 ];
 

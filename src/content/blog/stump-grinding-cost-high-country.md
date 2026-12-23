@@ -1,6 +1,6 @@
 ---
 title: "How Much Does Stump Grinding Cost in the High Country?"
-seoTitle: "Stump Grinding Cost in the High Country, NC — What Sets the Price"
+seoTitle: "Stump Grinding Cost in the High Country, NC"
 description: "What stump grinding costs around Boone and the High Country. Most single stumps run $100 to $400. Size, species, roots, and access set the price."
 pubDate: 2026-11-03
 heroImage: "stump-grinding"

@@ -1,7 +1,7 @@
 ---
 title: "What's Killing My Hemlocks? Hemlock Woolly Adelgid in the High Country"
-seoTitle: "Hemlock Woolly Adelgid in the High Country: Treat or Remove?"
-description: "White cottony tufts on your hemlock's twigs? How to spot hemlock woolly adelgid, when a tree can still be treated, and when a dying one is a hazard removal."
+seoTitle: "Hemlock Woolly Adelgid: Treat or Remove the Tree?"
+description: "White cottony tufts on your hemlock's twigs? How to spot hemlock woolly adelgid, when a tree can still be treated, and when a dying one needs to come down."
 pubDate: 2026-11-13
 heroImage: "dead-tree-removal"
 heroAlt: "River Birch Tree Service climber with a chainsaw working a tree removal in the High Country"

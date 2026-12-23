@@ -156,7 +156,7 @@ export const servicePages: Record<string, ServicePageData> = {
     hero: {
       emergencyTag: "🌲 Land, Lot & Driveway Clearing",
       subtitle:
-        "Building, expanding, or just opening up an overgrown mountain lot? River Birch clears trees, brush, and undergrowth for home sites, driveways, and fence lines across Watauga, Ashe & Avery Counties — fully insured, with careful, low-impact work on steep ground.",
+        "Building, expanding, or just opening up an overgrown mountain lot? River Birch is a tree service that also does land clearing: trees, brush, and undergrowth for home sites, driveways, and fence lines across Watauga, Ashe & Avery Counties. We're fully insured, and we do careful, low-impact work on steep ground.",
       trustSignals: ["Fully Insured", "Steep-Lot Experience", "5.0★ on Google", "Free Estimates"],
       secondaryCta: "Get a Free Estimate",
     },
@@ -167,7 +167,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     process: {
       title: "How Land & Lot Clearing Works",
-      sub: "From walk-through to a clean, build-ready lot. Here's the process.",
+      sub: "Land clearing from the first walk-through to a clean, build-ready lot. Here's the process.",
       ctaLabel: "Got a lot or driveway to clear? Let's walk it together — free estimate.",
       steps: [
         { title: "Walk the Property Together", text: "We walk the lot with you, mark what stays and what goes, talk access and slope, and give you a clear written estimate." },
@@ -182,10 +182,10 @@ export const servicePages: Record<string, ServicePageData> = {
       rows: DIFF_ROWS,
     },
     faqTitle: "Land & Lot Clearing Questions",
-    faqSub: "What to know about clearing mountain property across the High Country.",
+    faqSub: "What to know about land clearing on mountain property in Boone and across the High Country.",
     faqCtaLabel: "Planning a build or clearing a lot? Call River Birch for a free look.",
     faq: [
-      { q: "Do you clear steep mountain lots?", a: "Yes — steep, wooded, rocky High Country lots are our normal terrain. We plan each clearing around the slope and access so we protect the soil and drainage while getting the site ready." },
+      { q: "Do you do land clearing on steep mountain lots?", a: "Yes — steep, wooded, rocky High Country lots are our normal terrain. We plan each clearing around the slope and access so we protect the soil and drainage while getting the site ready." },
       { q: "Can you leave certain trees standing?", a: "Absolutely. We walk the property with you first and mark exactly what stays and what goes. Selective clearing that keeps your best trees is one of the things we do well." },
       { q: "Do you handle driveways and fence lines?", a: "Yes. Cutting in a new driveway, widening an existing one, or clearing a fence line are all common jobs for us across Deep Gap, Boone, and the rest of the High Country." },
       { q: "Do I need a permit to clear my land?", a: "It depends on the town, the scope, and things like grading and stream buffers. We'll tell you what we see and point you to the right local office, but confirming permits is ultimately the property owner's responsibility." },
